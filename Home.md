@@ -1,4 +1,6 @@
-Welcome to the Document-Summerization wiki!
+Welcome to the Document-Summerization wiki! 
+
+# Inclusive Data Hackathon Project by IndiraPriydarshini and Freda Dorbu  
 
 ### Problem Statement
 Develop an advanced generative AI solution for research & document summarization that leverages
